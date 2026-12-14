@@ -39,13 +39,10 @@ export const steps = [
       'Te cuento que el contenedor ya llegó a Cuba y se encuentra actualmente en el puerto de Mariel. A partir de acá comienza el proceso de ingreso y verificación.',
     icon: '/icons/ancla.png',
     supportsHold: true,
-    holdDescription: `¡Felicidades! ¡Tu vehículo ya se encuentra en Puerto Mariel, Cuba! 🇨🇺
-
-      ¡Cada vez estamos más cerca de que puedas disfrutarlo! Nos alegra muchísimo comunicarte que tu vehículo ya llegó a destino y estamos avanzando hacia la etapa final del proceso. 🙌
-
-      Actualmente, se encuentra en estado de espera (HOLD) hasta que completes el pago del saldo pendiente.
-
-      Una vez abonado el saldo total, levantaremos INMEDIATAMENTE este bloqueo y tu vehículo quedará liberado por nuestra parte para continuar con el proceso operativo correspondiente hasta su entrega.`,
+    holdDescription: `¡Felicidades! ¡Tu vehículo ya se encuentra en Puerto Mariel, Cuba!
+    ¡Cada vez estamos más cerca de que puedas disfrutarlo! Nos alegra muchísimo comunicarte que tu vehículo ya llegó a destino y estamos avanzando hacia la etapa final del proceso. 🙌
+    Actualmente, se encuentra en estado de espera (HOLD) hasta que completes el pago del saldo pendiente.
+    Una vez abonado el saldo total, levantaremos INMEDIATAMENTE este bloqueo y tu vehículo quedará liberado por nuestra parte para continuar con el proceso operativo correspondiente hasta su entrega.`,
   },
   {
     id: 5,
