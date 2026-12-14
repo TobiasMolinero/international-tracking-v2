@@ -4,7 +4,7 @@ import { serializeShipment } from '@/lib/serializerShipment';
 import { findShipmentBySaleNumber } from '@/lib/repositories/shipment.repository';
 
 export async function searchTracking(prevState: any, formData: FormData) {
-  const code = formData.get('trackingNumber')?.toString();
+  const code = formData.get('trackingNumber')?.toString().trim();
 
   if (!code) {
     throw new Error('Código requerido');
