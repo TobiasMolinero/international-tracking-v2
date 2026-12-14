@@ -36,7 +36,7 @@ export const steps = [
     key: 'ARRIBO_PUERTO',
     title: 'CONTENEDOR ARRIBÓ A PUERTO MARIEL',
     description:
-      'Te cuento que el contenedor ya llegó a Cuba y se encuentra actualmente en el puerto de Mariel. A partir de acá comienza el proceso de ingreso y verificación.',
+      'El contenedor ya llegó a Cuba y se encuentra actualmente en el puerto de Mariel. A partir de acá comienza el proceso de ingreso y verificación.',
     icon: '/icons/ancla.png',
     supportsHold: true,
     holdDescription: `¡Felicidades! ¡Tu vehículo ya se encuentra en Puerto Mariel, Cuba!
